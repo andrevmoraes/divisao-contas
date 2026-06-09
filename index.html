@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador Fechamento Apto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="editor hide-on-print">
+            <div class="header">
+                <h2>Gerador de Fechamento</h2>
+                <div class="header-right">
+                    <div id="status-indicator" class="status-indicator">Pronto</div>
+                    <button id="btn-export-pdf" class="btn-print">Exportar PDF</button>
+                    <button id="btn-export-html" class="btn-print">Exportar HTML</button>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Mês / Ano</label>
+                <input type="text" id="mes-ano">
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="margin-bottom: 0;">Categorias</h3>
+                <button id="btn-add-global-category" class="btn-add-category">+ Categoria</button>
+            </div>
+
+            <div id="form-container"></div>
+        </div>
+
+        <div class="preview-wrapper">
+            <div class="pdf-preview">
+                <h1>fechamento</h1>
+                <h2 id="out-mes">-</h2>
+
+                <div class="highlight-tile">
+                    <div class="label">sua parte</div>
+                    <div class="value"><span class="currency-symbol">R$</span> <span id="out-parte">0,00</span></div>
+                    <div class="total-geral">total do mês: R$ <span id="out-total">0,00</span></div>
+                </div>
+
+                <div id="tables-container"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
